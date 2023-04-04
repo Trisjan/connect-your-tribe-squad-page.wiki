@@ -21,4 +21,4 @@ Tijdens de les moesten we bedenken waarop je mensen zou kunnen filteren. Dit moe
 * [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
 * [x] Je hebt comments in je Node-code waarmee de code is uitgelegd
 * [x] Je hebt comments in de EJS bestanden waarmee een loop of andere Control Flow is uitgelegd
-* [x] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+* [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
